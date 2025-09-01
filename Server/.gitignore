@@ -1,0 +1,18 @@
+# Dependencies (already covered by root, but explicit is good)
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+logs/
+*.log
+
+# Optional: Uploaded files directory (if your app handles file uploads)
+uploads/
+public/uploads/
+
+# Runtime data (e.g., SQLite databases, if you use them)
+*.db
+*.sqlite
